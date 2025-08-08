@@ -1,0 +1,2 @@
+# nik
+pensamento computacional
